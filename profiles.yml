@@ -1,0 +1,18 @@
+user:
+  outputs:
+    dbttable:
+      account: LCCXRNW-II18574
+      auth_type: password
+      client_session_keep_alive: false
+      connect_retries: 3
+      connect_timeout: 30
+      database: dbtdemo
+      password: QWer!@34QWer!@34
+      retry_on_database_errors: true
+      role: null
+      schema: DBTSCHEMA
+      threads: 2
+      type: snowflake
+      user: src
+      warehouse: compute_wh
+  target: dbttable

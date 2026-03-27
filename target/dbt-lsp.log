@@ -1,0 +1,365 @@
+==================== 2026-03-27T06:42:12.358845Z | 833121e5-254d-45b0-b646-a0fda8489bea ====================
+06:42:12.358871 [info ]: Starting dbt LSP server
+06:42:12.358890 [info ]: Connecting to LSP client on port 56735
+06:42:12.359031 [info ]: Successfully connected to LSP client
+06:42:12.359039 [info ]: Creating LSP service...
+==================== 2026-03-27T06:42:13.750371Z | 19d72e0c-1f5e-4da5-9b78-b81edfd6da15 ====================
+06:42:13.750398 [info ]: Starting dbt LSP server
+06:42:13.750415 [info ]: Connecting to LSP client on port 47923
+06:42:13.750553 [info ]: Successfully connected to LSP client
+06:42:13.750561 [info ]: Creating LSP service...
+==================== 2026-03-27T06:42:18.310388Z | 454bc338-9592-454d-ab24-619a4c9fc362 ====================
+06:42:18.310416 [info ]: Starting dbt LSP server
+06:42:18.310433 [info ]: Connecting to LSP client on port 47035
+06:42:18.310577 [info ]: Successfully connected to LSP client
+06:42:18.310585 [info ]: Creating LSP service...
+==================== 2026-03-27T06:49:47.664324Z | 2e739ab6-3e7c-4dc8-ae65-44c8efab25dc ====================
+06:49:47.664354 [info ]: Starting dbt LSP server
+06:49:47.664370 [info ]: Connecting to LSP client on port 52915
+06:49:47.664500 [info ]: Successfully connected to LSP client
+06:49:47.664508 [info ]: Creating LSP service...
+==================== 2026-03-27T06:49:49.082832Z | 204fcb14-0748-4bab-be3c-fa4ed5ef8381 ====================
+06:49:49.082858 [info ]: Starting dbt LSP server
+06:49:49.082878 [info ]: Connecting to LSP client on port 60515
+06:49:49.083013 [info ]: Successfully connected to LSP client
+06:49:49.083021 [info ]: Creating LSP service...
+==================== 2026-03-27T06:49:51.847436Z | 09e3c517-fb81-4ee1-aeaf-2f9506ca0c37 ====================
+06:49:51.847464 [info ]: Starting dbt LSP server
+06:49:51.847480 [info ]: Connecting to LSP client on port 46819
+06:49:51.847617 [info ]: Successfully connected to LSP client
+06:49:51.847624 [info ]: Creating LSP service...
+==================== 2026-03-27T06:49:55.819183Z | ae9b16fb-9ac0-43a2-9e82-aa08cb4f5616 ====================
+06:49:55.819213 [info ]: Starting dbt LSP server
+06:49:55.819230 [info ]: Connecting to LSP client on port 35905
+06:49:55.819369 [info ]: Successfully connected to LSP client
+06:49:55.819379 [info ]: Creating LSP service...
+==================== 2026-03-27T06:50:04.314148Z | 433e3558-9aed-47df-b269-54ef6fbfe060 ====================
+06:50:04.314174 [info ]: Starting dbt LSP server
+06:50:04.314187 [info ]: Connecting to LSP client on port 56685
+06:50:04.314327 [info ]: Successfully connected to LSP client
+06:50:04.314335 [info ]: Creating LSP service...
+==================== 2026-03-27T06:50:14.601978Z | aeb0c593-d500-4a69-8f9f-6b0f293594b9 ====================
+06:50:14.602007 [info ]: Starting dbt LSP server
+06:50:14.602025 [info ]: Connecting to LSP client on port 43009
+06:50:14.602181 [info ]: Successfully connected to LSP client
+06:50:14.602190 [info ]: Creating LSP service...
+==================== 2026-03-27T06:50:25.012314Z | 218ee345-3231-4ead-9d92-9752aee67fdd ====================
+06:50:25.012341 [info ]: Starting dbt LSP server
+06:50:25.012360 [info ]: Connecting to LSP client on port 36429
+06:50:25.012502 [info ]: Successfully connected to LSP client
+06:50:25.012509 [info ]: Creating LSP service...
+==================== 2026-03-27T06:50:35.458842Z | 83faa1d1-291d-4645-8c29-70dfde51b184 ====================
+06:50:35.458874 [info ]: Starting dbt LSP server
+06:50:35.458890 [info ]: Connecting to LSP client on port 55973
+06:50:35.459037 [info ]: Successfully connected to LSP client
+06:50:35.459045 [info ]: Creating LSP service...
+==================== 2026-03-27T06:50:46.536808Z | edb00f19-271e-41d7-b8da-64e0ad8ac50f ====================
+06:50:46.536840 [info ]: Starting dbt LSP server
+06:50:46.536853 [info ]: Connecting to LSP client on port 55865
+06:50:46.536996 [info ]: Successfully connected to LSP client
+06:50:46.537003 [info ]: Creating LSP service...
+==================== 2026-03-27T06:50:53.037747Z | 45e1146c-f6ad-4d49-9149-0c5f5362f0ac ====================
+06:50:53.037779 [info ]: Starting dbt LSP server
+06:50:53.037792 [info ]: Connecting to LSP client on port 45027
+06:50:53.037932 [info ]: Successfully connected to LSP client
+06:50:53.037940 [info ]: Creating LSP service...
+==================== 2026-03-27T06:50:54.438464Z | 4321d32e-6d4e-4c9f-ba36-b7a1b3fe2245 ====================
+06:50:54.438495 [info ]: Starting dbt LSP server
+06:50:54.438511 [info ]: Connecting to LSP client on port 37801
+06:50:54.438664 [info ]: Successfully connected to LSP client
+06:50:54.438672 [info ]: Creating LSP service...
+==================== 2026-03-27T06:51:05.603914Z | 50aa7b10-c2b8-4c77-8c80-76d7bcd6244a ====================
+06:51:05.603945 [info ]: Starting dbt LSP server
+06:51:05.603958 [info ]: Connecting to LSP client on port 46727
+06:51:05.604105 [info ]: Successfully connected to LSP client
+06:51:05.604114 [info ]: Creating LSP service...
+==================== 2026-03-27T06:51:16.859524Z | 0fc6d567-0299-4bc3-87c1-b18a0c9df2f5 ====================
+06:51:16.859550 [info ]: Starting dbt LSP server
+06:51:16.859569 [info ]: Connecting to LSP client on port 58445
+06:51:16.859711 [info ]: Successfully connected to LSP client
+06:51:16.859718 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:11.607135Z | 4f4e0098-049d-4e3f-a483-fa522df2ac22 ====================
+06:53:11.607164 [info ]: Starting dbt LSP server
+06:53:11.607177 [info ]: Connecting to LSP client on port 56619
+06:53:11.607362 [info ]: Successfully connected to LSP client
+06:53:11.607374 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:12.998815Z | 531caf28-f2d5-4ec2-a48c-6eb70e353513 ====================
+06:53:12.998851 [info ]: Starting dbt LSP server
+06:53:12.998878 [info ]: Connecting to LSP client on port 58837
+06:53:12.999029 [info ]: Successfully connected to LSP client
+06:53:12.999039 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:15.456245Z | 2ee81fc4-abfa-4799-9f14-1194f85fb544 ====================
+06:53:15.456275 [info ]: Starting dbt LSP server
+06:53:15.456294 [info ]: Connecting to LSP client on port 37753
+06:53:15.456427 [info ]: Successfully connected to LSP client
+06:53:15.456434 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:28.514055Z | 776a352a-2b45-4ca2-b284-31bbe8ba5033 ====================
+06:53:28.514086 [info ]: Starting dbt LSP server
+06:53:28.514105 [info ]: Connecting to LSP client on port 33831
+06:53:28.514256 [info ]: Successfully connected to LSP client
+06:53:28.514264 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:29.975098Z | 310dd103-a597-4507-8ae5-0d9f5494de07 ====================
+06:53:29.975129 [info ]: Starting dbt LSP server
+06:53:29.975145 [info ]: Connecting to LSP client on port 45253
+06:53:29.975276 [info ]: Successfully connected to LSP client
+06:53:29.975283 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:32.481039Z | 6ec37964-0951-44a5-b977-748116df6e03 ====================
+06:53:32.481067 [info ]: Starting dbt LSP server
+06:53:32.481083 [info ]: Connecting to LSP client on port 40549
+06:53:32.481216 [info ]: Successfully connected to LSP client
+06:53:32.481224 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:37.046290Z | 8eca3769-7f4c-4dff-ae45-5d52beb282c7 ====================
+06:53:37.046320 [info ]: Starting dbt LSP server
+06:53:37.046332 [info ]: Connecting to LSP client on port 43951
+06:53:37.046479 [info ]: Successfully connected to LSP client
+06:53:37.046486 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:45.499573Z | 881bd118-89e6-46f4-a36a-1f8ea04e7023 ====================
+06:53:45.499605 [info ]: Starting dbt LSP server
+06:53:45.499620 [info ]: Connecting to LSP client on port 40663
+06:53:45.499756 [info ]: Successfully connected to LSP client
+06:53:45.499764 [info ]: Creating LSP service...
+==================== 2026-03-27T06:53:56.740484Z | 5b2d18c0-29aa-46f6-9333-a758c9b2c93f ====================
+06:53:56.740529 [info ]: Starting dbt LSP server
+06:53:56.740551 [info ]: Connecting to LSP client on port 46003
+06:53:56.740661 [info ]: Successfully connected to LSP client
+06:53:56.740672 [info ]: Creating LSP service...
+==================== 2026-03-27T06:54:08.104434Z | 13e5de89-9ca0-4de8-a5fc-14fa3e763ef0 ====================
+06:54:08.104465 [info ]: Starting dbt LSP server
+06:54:08.104481 [info ]: Connecting to LSP client on port 38759
+06:54:08.104613 [info ]: Successfully connected to LSP client
+06:54:08.104621 [info ]: Creating LSP service...
+==================== 2026-03-27T06:54:19.136218Z | 3daf4ecd-ce0a-4e8c-9e6d-7e28ed0a7779 ====================
+06:54:19.136248 [info ]: Starting dbt LSP server
+06:54:19.136263 [info ]: Connecting to LSP client on port 47343
+06:54:19.136401 [info ]: Successfully connected to LSP client
+06:54:19.136411 [info ]: Creating LSP service...
+==================== 2026-03-27T06:54:30.263572Z | d5e70b83-822c-467d-bc6b-4ff3edb4d854 ====================
+06:54:30.263602 [info ]: Starting dbt LSP server
+06:54:30.263619 [info ]: Connecting to LSP client on port 36205
+06:54:30.263764 [info ]: Successfully connected to LSP client
+06:54:30.263773 [info ]: Creating LSP service...
+==================== 2026-03-27T06:54:41.538283Z | a4466171-9c00-4d65-9c41-3121c69d07d6 ====================
+06:54:41.538316 [info ]: Starting dbt LSP server
+06:54:41.538331 [info ]: Connecting to LSP client on port 36083
+06:54:41.538476 [info ]: Successfully connected to LSP client
+06:54:41.538483 [info ]: Creating LSP service...
+==================== 2026-03-27T06:54:51.993034Z | 1d7a7f5f-bb92-482f-b6ce-41347f3f7ba6 ====================
+06:54:51.993064 [info ]: Starting dbt LSP server
+06:54:51.993076 [info ]: Connecting to LSP client on port 38997
+06:54:51.993211 [info ]: Successfully connected to LSP client
+06:54:51.993219 [info ]: Creating LSP service...
+==================== 2026-03-27T06:55:04.057494Z | 31f16059-761a-4418-a157-17adfb0f99db ====================
+06:55:04.057525 [info ]: Starting dbt LSP server
+06:55:04.057540 [info ]: Connecting to LSP client on port 32809
+06:55:04.057678 [info ]: Successfully connected to LSP client
+06:55:04.057686 [info ]: Creating LSP service...
+==================== 2026-03-27T06:55:15.064100Z | 246a572a-8793-45c6-b47f-7e0c218d003b ====================
+06:55:15.064132 [info ]: Starting dbt LSP server
+06:55:15.064150 [info ]: Connecting to LSP client on port 36169
+06:55:15.064321 [info ]: Successfully connected to LSP client
+06:55:15.064329 [info ]: Creating LSP service...
+==================== 2026-03-27T06:55:26.192912Z | 834ecb32-c136-45b1-8fe6-2bd760c01f50 ====================
+06:55:26.192942 [info ]: Starting dbt LSP server
+06:55:26.192958 [info ]: Connecting to LSP client on port 37431
+06:55:26.193095 [info ]: Successfully connected to LSP client
+06:55:26.193103 [info ]: Creating LSP service...
+==================== 2026-03-27T06:55:37.317459Z | 6b515d8f-8f21-41f9-804e-f2738d8dbf72 ====================
+06:55:37.317487 [info ]: Starting dbt LSP server
+06:55:37.317507 [info ]: Connecting to LSP client on port 33105
+06:55:37.317643 [info ]: Successfully connected to LSP client
+06:55:37.317650 [info ]: Creating LSP service...
+==================== 2026-03-27T06:55:50.411881Z | 1eaf0885-bb37-403c-bfa9-f4f159c80c9b ====================
+06:55:50.411910 [info ]: Starting dbt LSP server
+06:55:50.411927 [info ]: Connecting to LSP client on port 33157
+06:55:50.412063 [info ]: Successfully connected to LSP client
+06:55:50.412071 [info ]: Creating LSP service...
+==================== 2026-03-27T06:55:51.888981Z | 0f46dbf7-7676-4e64-9333-f56c4fc1b07b ====================
+06:55:51.889014 [info ]: Starting dbt LSP server
+06:55:51.889026 [info ]: Connecting to LSP client on port 46449
+06:55:51.889180 [info ]: Successfully connected to LSP client
+06:55:51.889188 [info ]: Creating LSP service...
+==================== 2026-03-27T06:55:54.325110Z | d1f9b498-d37d-44d4-b12d-bf58f56df33c ====================
+06:55:54.325139 [info ]: Starting dbt LSP server
+06:55:54.325154 [info ]: Connecting to LSP client on port 36207
+06:55:54.325285 [info ]: Successfully connected to LSP client
+06:55:54.325292 [info ]: Creating LSP service...
+==================== 2026-03-27T06:55:58.751250Z | 3fe573cb-4c61-4fc7-b696-788d66f08cfb ====================
+06:55:58.751279 [info ]: Starting dbt LSP server
+06:55:58.751297 [info ]: Connecting to LSP client on port 60037
+06:55:58.751439 [info ]: Successfully connected to LSP client
+06:55:58.751446 [info ]: Creating LSP service...
+==================== 2026-03-27T06:56:07.824680Z | efcbe801-0f2d-4c43-b9eb-36709fdae7dd ====================
+06:56:07.824711 [info ]: Starting dbt LSP server
+06:56:07.824729 [info ]: Connecting to LSP client on port 45397
+06:56:07.824864 [info ]: Successfully connected to LSP client
+06:56:07.824872 [info ]: Creating LSP service...
+==================== 2026-03-27T06:56:19.766250Z | 78fe7a59-5abb-49a3-877f-e3674b7befe7 ====================
+06:56:19.766281 [info ]: Starting dbt LSP server
+06:56:19.766294 [info ]: Connecting to LSP client on port 43751
+06:56:19.766436 [info ]: Successfully connected to LSP client
+06:56:19.766445 [info ]: Creating LSP service...
+==================== 2026-03-27T06:56:31.836016Z | 7446cdee-aa6b-43d7-b3b1-ebd4e9f9d6ab ====================
+06:56:31.836045 [info ]: Starting dbt LSP server
+06:56:31.836060 [info ]: Connecting to LSP client on port 34007
+06:56:31.836194 [info ]: Successfully connected to LSP client
+06:56:31.836202 [info ]: Creating LSP service...
+==================== 2026-03-27T06:56:43.771412Z | ba3972ca-f0e3-4ace-9881-64603d3dbe5b ====================
+06:56:43.771442 [info ]: Starting dbt LSP server
+06:56:43.771457 [info ]: Connecting to LSP client on port 50717
+06:56:43.771596 [info ]: Successfully connected to LSP client
+06:56:43.771606 [info ]: Creating LSP service...
+==================== 2026-03-27T06:56:56.935836Z | 184d021f-cef3-481c-abaa-75d075aa5ba2 ====================
+06:56:56.935868 [info ]: Starting dbt LSP server
+06:56:56.935887 [info ]: Connecting to LSP client on port 44217
+06:56:56.936026 [info ]: Successfully connected to LSP client
+06:56:56.936034 [info ]: Creating LSP service...
+==================== 2026-03-27T06:57:09.632385Z | 36c23af6-fef0-45c9-a609-d42c1cda29eb ====================
+06:57:09.632416 [info ]: Starting dbt LSP server
+06:57:09.632432 [info ]: Connecting to LSP client on port 57437
+06:57:09.632563 [info ]: Successfully connected to LSP client
+06:57:09.632570 [info ]: Creating LSP service...
+==================== 2026-03-27T06:57:20.683835Z | 0ab3e406-ebb9-4b05-96a7-d184947f5057 ====================
+06:57:20.683861 [info ]: Starting dbt LSP server
+06:57:20.683879 [info ]: Connecting to LSP client on port 58925
+06:57:20.684018 [info ]: Successfully connected to LSP client
+06:57:20.684026 [info ]: Creating LSP service...
+==================== 2026-03-27T06:57:30.246058Z | a17d9294-5a01-41e6-a529-5a77a4a20ccf ====================
+06:57:30.246086 [info ]: Starting dbt LSP server
+06:57:30.246099 [info ]: Connecting to LSP client on port 37675
+06:57:30.246251 [info ]: Successfully connected to LSP client
+06:57:30.246260 [info ]: Creating LSP service...
+==================== 2026-03-27T06:57:31.719210Z | 28ca40cb-0228-4bc5-8013-400b4088eed7 ====================
+06:57:31.719242 [info ]: Starting dbt LSP server
+06:57:31.719260 [info ]: Connecting to LSP client on port 40957
+06:57:31.719388 [info ]: Successfully connected to LSP client
+06:57:31.719396 [info ]: Creating LSP service...
+==================== 2026-03-27T06:57:32.082658Z | 696fb2ad-647b-4dcb-95f4-64b0c8c7d513 ====================
+06:57:32.082684 [info ]: Starting dbt LSP server
+06:57:32.082703 [info ]: Connecting to LSP client on port 41355
+06:57:32.082840 [info ]: Successfully connected to LSP client
+06:57:32.082848 [info ]: Creating LSP service...
+==================== 2026-03-27T07:02:30.319548Z | b9d45777-acba-4922-9b65-a0caa406a075 ====================
+07:02:30.319588 [info ]: Starting dbt LSP server
+07:02:30.319610 [info ]: Connecting to LSP client on port 54601
+07:02:30.319760 [info ]: Successfully connected to LSP client
+07:02:30.319769 [info ]: Creating LSP service...
+==================== 2026-03-27T07:02:31.727233Z | ae77ca0c-6379-4f6e-aecf-5de26bdc27cd ====================
+07:02:31.727263 [info ]: Starting dbt LSP server
+07:02:31.727276 [info ]: Connecting to LSP client on port 43699
+07:02:31.727417 [info ]: Successfully connected to LSP client
+07:02:31.727425 [info ]: Creating LSP service...
+==================== 2026-03-27T07:02:34.228674Z | 70a68bca-dd75-4271-ab4e-87e4c7237297 ====================
+07:02:34.228704 [info ]: Starting dbt LSP server
+07:02:34.228722 [info ]: Connecting to LSP client on port 53749
+07:02:34.228854 [info ]: Successfully connected to LSP client
+07:02:34.228862 [info ]: Creating LSP service...
+==================== 2026-03-27T07:02:38.496131Z | 9bc1b4f0-f7bc-4ffe-8d71-13c4422e515c ====================
+07:02:38.496162 [info ]: Starting dbt LSP server
+07:02:38.496178 [info ]: Connecting to LSP client on port 42019
+07:02:38.496317 [info ]: Successfully connected to LSP client
+07:02:38.496324 [info ]: Creating LSP service...
+==================== 2026-03-27T07:02:46.910532Z | 9533bf94-8e38-4a41-bad7-b347649f4cb5 ====================
+07:02:46.910561 [info ]: Starting dbt LSP server
+07:02:46.910577 [info ]: Connecting to LSP client on port 44983
+07:02:46.910717 [info ]: Successfully connected to LSP client
+07:02:46.910726 [info ]: Creating LSP service...
+==================== 2026-03-27T07:02:57.732471Z | e7b21b02-b539-4c2d-a6b0-4f0af416dd5d ====================
+07:02:57.732508 [info ]: Starting dbt LSP server
+07:02:57.732529 [info ]: Connecting to LSP client on port 54585
+07:02:57.732682 [info ]: Successfully connected to LSP client
+07:02:57.732690 [info ]: Creating LSP service...
+==================== 2026-03-27T07:03:08.092922Z | b0685a86-62ca-4a40-b7c0-c81b640b8951 ====================
+07:03:08.092948 [info ]: Starting dbt LSP server
+07:03:08.092960 [info ]: Connecting to LSP client on port 36267
+07:03:08.093105 [info ]: Successfully connected to LSP client
+07:03:08.093113 [info ]: Creating LSP service...
+==================== 2026-03-27T07:03:18.680701Z | 82cebdcf-5732-4624-a23a-55a0c94a8302 ====================
+07:03:18.680733 [info ]: Starting dbt LSP server
+07:03:18.680750 [info ]: Connecting to LSP client on port 47933
+07:03:18.680900 [info ]: Successfully connected to LSP client
+07:03:18.680910 [info ]: Creating LSP service...
+==================== 2026-03-27T07:03:29.580544Z | e3e09762-dc24-44d7-8384-1a579017dfb8 ====================
+07:03:29.580572 [info ]: Starting dbt LSP server
+07:03:29.580588 [info ]: Connecting to LSP client on port 45329
+07:03:29.580728 [info ]: Successfully connected to LSP client
+07:03:29.580736 [info ]: Creating LSP service...
+==================== 2026-03-27T07:03:40.703846Z | 9656ed58-2924-4e40-85f7-b5ddc3f5d73f ====================
+07:03:40.703873 [info ]: Starting dbt LSP server
+07:03:40.703889 [info ]: Connecting to LSP client on port 46275
+07:03:40.704024 [info ]: Successfully connected to LSP client
+07:03:40.704033 [info ]: Creating LSP service...
+==================== 2026-03-27T07:03:51.766197Z | f5e31581-676c-45e8-80c6-7fb9ad129520 ====================
+07:03:51.766224 [info ]: Starting dbt LSP server
+07:03:51.766244 [info ]: Connecting to LSP client on port 49181
+07:03:51.766381 [info ]: Successfully connected to LSP client
+07:03:51.766389 [info ]: Creating LSP service...
+==================== 2026-03-27T07:04:02.946789Z | e2041812-37aa-4b50-bb39-52c01f83f5f4 ====================
+07:04:02.946817 [info ]: Starting dbt LSP server
+07:04:02.946834 [info ]: Connecting to LSP client on port 52895
+07:04:02.946964 [info ]: Successfully connected to LSP client
+07:04:02.946971 [info ]: Creating LSP service...
+==================== 2026-03-27T07:04:14.479194Z | 8c2b74da-51f6-4149-b0ce-a24ca43c0eaa ====================
+07:04:14.479222 [info ]: Starting dbt LSP server
+07:04:14.479235 [info ]: Connecting to LSP client on port 56779
+07:04:14.479373 [info ]: Successfully connected to LSP client
+07:04:14.479381 [info ]: Creating LSP service...
+==================== 2026-03-27T07:04:25.814783Z | 2c725606-7834-4011-a2f9-0c5f8ab4c621 ====================
+07:04:25.814813 [info ]: Starting dbt LSP server
+07:04:25.814828 [info ]: Connecting to LSP client on port 55409
+07:04:25.814963 [info ]: Successfully connected to LSP client
+07:04:25.814972 [info ]: Creating LSP service...
+==================== 2026-03-27T07:04:36.923454Z | b646d41d-a6c4-477d-8de5-9002f4e0224f ====================
+07:04:36.923480 [info ]: Starting dbt LSP server
+07:04:36.923500 [info ]: Connecting to LSP client on port 44025
+07:04:36.923636 [info ]: Successfully connected to LSP client
+07:04:36.923647 [info ]: Creating LSP service...
+==================== 2026-03-27T07:04:48.771245Z | 73d9cb1a-fb6e-44cd-bb9c-fdf2701e8547 ====================
+07:04:48.771274 [info ]: Starting dbt LSP server
+07:04:48.771290 [info ]: Connecting to LSP client on port 48513
+07:04:48.771427 [info ]: Successfully connected to LSP client
+07:04:48.771434 [info ]: Creating LSP service...
+==================== 2026-03-27T07:04:59.782666Z | df43ac36-0ac9-47c8-8789-f4da597d4f18 ====================
+07:04:59.782705 [info ]: Starting dbt LSP server
+07:04:59.782727 [info ]: Connecting to LSP client on port 41167
+07:04:59.782891 [info ]: Successfully connected to LSP client
+07:04:59.782903 [info ]: Creating LSP service...
+==================== 2026-03-27T07:05:10.793259Z | e31e59ec-747c-42fe-8701-318df8addb7d ====================
+07:05:10.793283 [info ]: Starting dbt LSP server
+07:05:10.793304 [info ]: Connecting to LSP client on port 40849
+07:05:10.793441 [info ]: Successfully connected to LSP client
+07:05:10.793449 [info ]: Creating LSP service...
+==================== 2026-03-27T07:05:21.774994Z | a7a73d6f-a171-432d-9e7e-28c4074600cc ====================
+07:05:21.775026 [info ]: Starting dbt LSP server
+07:05:21.775042 [info ]: Connecting to LSP client on port 51875
+07:05:21.775180 [info ]: Successfully connected to LSP client
+07:05:21.775187 [info ]: Creating LSP service...
+==================== 2026-03-27T07:05:32.841457Z | ea6eba7c-318c-40c3-9a52-5656e395bc28 ====================
+07:05:32.841483 [info ]: Starting dbt LSP server
+07:05:32.841499 [info ]: Connecting to LSP client on port 56835
+07:05:32.841644 [info ]: Successfully connected to LSP client
+07:05:32.841653 [info ]: Creating LSP service...
+==================== 2026-03-27T07:05:43.870225Z | f0196455-2e1e-423f-9d7d-8ef271fd1e0c ====================
+07:05:43.870252 [info ]: Starting dbt LSP server
+07:05:43.870266 [info ]: Connecting to LSP client on port 36063
+07:05:43.870402 [info ]: Successfully connected to LSP client
+07:05:43.870410 [info ]: Creating LSP service...
+==================== 2026-03-27T07:05:54.981235Z | 8cf0e7c0-c87c-4f27-a820-e8a45b06e0c0 ====================
+07:05:54.981262 [info ]: Starting dbt LSP server
+07:05:54.981275 [info ]: Connecting to LSP client on port 47795
+07:05:54.981418 [info ]: Successfully connected to LSP client
+07:05:54.981426 [info ]: Creating LSP service...
+==================== 2026-03-27T07:06:06.826012Z | fed9b354-ad3b-4b34-8acb-db9e3f76bb84 ====================
+07:06:06.826039 [info ]: Starting dbt LSP server
+07:06:06.826059 [info ]: Connecting to LSP client on port 39295
+07:06:06.826210 [info ]: Successfully connected to LSP client
+07:06:06.826217 [info ]: Creating LSP service...
+==================== 2026-03-27T07:06:18.793374Z | 89d8a846-27e0-4b12-b287-cef08e363c5b ====================
+07:06:18.793402 [info ]: Starting dbt LSP server
+07:06:18.793417 [info ]: Connecting to LSP client on port 50799
+07:06:18.793557 [info ]: Successfully connected to LSP client
+07:06:18.793564 [info ]: Creating LSP service...
+==================== 2026-03-27T07:06:30.854650Z | dc8da1ec-0e5d-4f4b-b101-def803e4fead ====================
+07:06:30.854677 [info ]: Starting dbt LSP server
+07:06:30.854695 [info ]: Connecting to LSP client on port 58099
+07:06:30.854838 [info ]: Successfully connected to LSP client
+07:06:30.854845 [info ]: Creating LSP service...
